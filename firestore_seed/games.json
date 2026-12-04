@@ -1,0 +1,74 @@
+[
+  {
+    "id": "g1",
+    "title": "Eclipse Protocol",
+    "genre": "Acción",
+    "platform": "PC · PS5",
+    "price": 59.99,
+    "rating": 4.9,
+    "description": "En una ciudad al borde del colapso, cada decisión cambia el rumbo de tu misión. Explora, combate y descubre quién controla realmente la red.",
+    "color": 4283184293,
+    "icon": 5787,
+    "badge": "MÁS VENDIDO"
+  },
+  {
+    "id": "g2",
+    "title": "Neon Drift",
+    "genre": "Carreras",
+    "platform": "PC · Xbox",
+    "price": 39.99,
+    "rating": 4.8,
+    "description": "Acelera por una metrópolis iluminada por neón y domina curvas imposibles en carreras nocturnas de alto riesgo.",
+    "color": 4278747020,
+    "icon": 3666,
+    "badge": "NUEVO"
+  },
+  {
+    "id": "g3",
+    "title": "Kingdoms of Ash",
+    "genre": "RPG",
+    "platform": "PC · PS5",
+    "price": 49.99,
+    "rating": 4.7,
+    "description": "Forma alianzas, levanta un reino y enfrenta criaturas antiguas en una aventura de fantasía oscura.",
+    "color": 4288301861,
+    "icon": 3642,
+    "badge": null
+  },
+  {
+    "id": "g4",
+    "title": "Starlight Frontier",
+    "genre": "Aventura",
+    "platform": "PC · Switch",
+    "price": 29.99,
+    "rating": 4.6,
+    "description": "Viaja a planetas desconocidos, reúne recursos y encuentra un nuevo hogar entre las estrellas.",
+    "color": 4281426575,
+    "icon": 3645,
+    "badge": "−25%"
+  },
+  {
+    "id": "g5",
+    "title": "Shadow Circuit",
+    "genre": "Acción",
+    "platform": "PC · Xbox",
+    "price": 34.99,
+    "rating": 4.5,
+    "description": "Infiltra instalaciones corporativas con herramientas de sigilo, reflejos rápidos y estrategia.",
+    "color": 4284169585,
+    "icon": 3643,
+    "badge": null
+  },
+  {
+    "id": "g6",
+    "title": "Wildwood Tales",
+    "genre": "Aventura",
+    "platform": "PC · Switch",
+    "price": 24.99,
+    "rating": 4.8,
+    "description": "Una aventura acogedora por bosques encantados, pueblos tranquilos y secretos por descubrir.",
+    "color": 4283332690,
+    "icon": 3642,
+    "badge": null
+  }
+]
