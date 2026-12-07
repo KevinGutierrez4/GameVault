@@ -70,3 +70,8 @@ lib/
 firestore.rules
 firestore_seed/games.json
 ```
+
+## Reparto del trabajo
+
+Las seis partes, responsables, ramas sugeridas, orden y evidencias están en [DISTRIBUCION_TAREAS.md](DISTRIBUCION_TAREAS.md).
+
