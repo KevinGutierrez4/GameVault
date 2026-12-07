@@ -1,0 +1,8 @@
+/.gradle
+/captures/
+/local.properties
+/app/debug
+/app/profile
+/app/release
+GeneratedPluginRegistrant.java
+.cxx/
