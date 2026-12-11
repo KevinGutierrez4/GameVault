@@ -6,6 +6,32 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    match /releaseCalendar/{releaseId} {
+      allow read: if true;
+      allow create, update: if request.auth != null && (
+        (releaseId == '_metadata'
+          && request.resource.data.count is int
+          && request.resource.data.updatedAt is timestamp)
+        || (releaseId != '_metadata'
+          && request.resource.data.title is string
+          && request.resource.data.release is string
+          && request.resource.data.platforms is list)
+      );
+      allow delete: if request.auth != null && releaseId != '_metadata';
+    }
+
+    match /users/{userId} {
+      allow read, create, update: if request.auth != null
+        && request.auth.uid == userId;
+      allow delete: if request.auth != null
+        && request.auth.uid == userId;
+
+      match /library/{gameId} {
+        allow read, create, update, delete: if request.auth != null
+          && request.auth.uid == userId;
+      }
+    }
+
     match /orders/{orderId} {
       allow create: if request.auth != null
         && request.resource.data.userId == request.auth.uid
