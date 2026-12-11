@@ -1,0 +1,1991 @@
+{
+  "generatedBy": "gamevault-gamer",
+  "updatedAt": "2026-12-11T04:08:51.533Z",
+  "games": [
+    {
+      "id": 425582111,
+      "slug": "the-legend-of-zelda-breath-of-the-wild",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "genre": "Acción-aventura",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+      "description": "The Legend of Zelda: Breath of the Wild is a 2017 action-adventure game developed by Nintendo EPD for the Wii U and Nintendo Switch. Set near the end of the Zelda timeline, it follows Link as he sets out to save Princess Zelda and prevent Calamity Ganon from destroying the world. The player explores the open world of Hyrule, collects items, and completes objectives such as puzzles and side quests. Breath of the Wild's world is unstructured and encourages exploration and experimentation; the story can be completed in a nonlinear fashion."
+    },
+    {
+      "id": 2135398647,
+      "slug": "super-mario-odyssey",
+      "title": "Super Mario Odyssey",
+      "genre": "Plataformas",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+      "description": "Super Mario Odyssey is a 2017 platform game developed and published by Nintendo for the Nintendo Switch. An installment in the Super Mario series, it follows Mario and his new ally Cappy—a sentient hat—as they journey across various kingdoms to save Princess Peach from Mario's nemesis Bowser's plans of forced marriage. In contrast to the linear gameplay of prior entries, the game returns to the primarily open-ended, 3D platform gameplay featured in Super Mario 64 and Super Mario Sunshine."
+    },
+    {
+      "id": 35743421,
+      "slug": "god-of-war",
+      "title": "God of War",
+      "genre": "Acción",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/God_of_War",
+      "description": "A god of war is a deity associated with war."
+    },
+    {
+      "id": 1793844150,
+      "slug": "elden-ring",
+      "title": "Elden Ring",
+      "genre": "Aventura RPG",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Elden_Ring",
+      "description": "Elden Ring is a 2022 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. It was directed by Hidetaka Miyazaki and Yui Tanimura, with worldbuilding by the fantasy writer George R. R. Martin. It was released for PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S on February 25, 2022, and for Nintendo Switch 2 on August 28, 2026. Players control a customizable character on a quest across the Lands Between to repair the Elden Ring and become the new Elden Lord."
+    },
+    {
+      "id": 11659998,
+      "slug": "hollow-knight",
+      "title": "Hollow Knight",
+      "genre": "Plataformas de acción",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/de/Hollow_Knight_2026_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Hollow_Knight",
+      "description": "Hollow Knight is a 2017 Metroidvania video game developed and published by Australian independent development studio Team Cherry. The player controls a nameless insectoid warrior in exploring Hallownest, a fallen kingdom plagued by a supernatural disease. The game is set in diverse subterranean locations, featuring friendly and hostile insectoid characters and numerous bosses. Players have the opportunity to unlock abilities as they explore, along with pieces of lore and flavour text that are spread throughout the kingdom."
+    },
+    {
+      "id": 383394347,
+      "slug": "the-witcher-3-wild-hunt",
+      "title": "The Witcher 3: Wild Hunt",
+      "genre": "Aventura RPG",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/The_Witcher_3_-_Standard_Edition_Unboxing_%28Official_Trailer%29_cover.jpg/330px-The_Witcher_3_-_Standard_Edition_Unboxing_%28Official_Trailer%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/The_Witcher_3%3A_Wild_Hunt",
+      "description": "The Witcher 3: Wild Hunt‍ is a 2015 action role-playing game developed and published by CD Projekt. It is the sequel to the 2011 game The Witcher 2: Assassins of Kings and the third game in The Witcher video game series, played in an open world with a third-person perspective. The games follow The Witcher series of fantasy novels by Polish author Andrzej Sapkowski."
+    },
+    {
+      "id": 600728522,
+      "slug": "red-dead-redemption-2",
+      "title": "Red Dead Redemption 2",
+      "genre": "Aventura en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+      "description": "Red Dead Redemption 2 is a 2018 action-adventure game developed and published by Rockstar Games. The game is the third entry in the Red Dead series and a prequel to the 2010 game Red Dead Redemption. The story is set in a fictionalized representation of the United States in 1899 and follows the exploits of Arthur Morgan, an outlaw and member of the Van der Linde gang, who must face the challenges of a declining Wild West, while attempting to survive against government forces, rival gangs, and other adversaries. The game is presented through first- and third-person perspectives, and the player may freely roam its interactive open world. Gameplay elements include shootouts, robberies, hunting, horseback riding, interacting with non-player characters, and maintaining the character's honor rating through moral choices and deeds. A bounty system governs the response of law enforcement and bou"
+    },
+    {
+      "id": 488801379,
+      "slug": "cyberpunk-2077",
+      "title": "Cyberpunk 2077",
+      "genre": "Aventura en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "description": "Cyberpunk 2077 is a 2020 action role-playing game developed by CD Projekt Red and published by CD Projekt. Based on and set in the fictional universe of Mike Pondsmith's Cyberpunk series of tabletop games, Cyberpunk 2077 takes place in the dystopian metropolis of Night City in California. The player assumes the role of V, a cybernetically-enhanced mercenary who is reluctantly imbued with an experimental \"biochip\" containing the engram of legendary rocker-turned-terrorist Johnny Silverhand. As Johnny's consciousness begins overwriting V's own, the two must work together to separate from each other and save V's life by confronting the Arasaka Corporation, a powerful megacorporation acting as the de facto ruler of Night City."
+    },
+    {
+      "id": 1802278543,
+      "slug": "final-fantasy-vii-remake",
+      "title": "Final Fantasy VII Remake",
+      "genre": "RPG de acción",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/ce/FFVIIRemake.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Remake",
+      "description": "Final Fantasy VII Remake is a 2020 action role-playing game developed and published by Square Enix for the PlayStation 4. It is the first in a trilogy of games remaking Final Fantasy VII (1997), originally released for the PlayStation. An enhanced version, Final Fantasy VII Remake Intergrade, was released for PlayStation 5 and Windows in 2021, followed by ports for the Nintendo Switch 2 and Xbox Series X/S in 2026."
+    },
+    {
+      "id": 1093967752,
+      "slug": "sekiro-shadows-die-twice",
+      "title": "Sekiro: Shadows Die Twice",
+      "genre": "Acción-aventura",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/6/6e/Sekiro_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Sekiro%3A_Shadows_Die_Twice",
+      "description": "Sekiro: Shadows Die Twice is a 2019 action-adventure game developed by FromSoftware. It was released in Japan by FromSoftware and internationally by Activision for the PlayStation 4, Windows and Xbox One in March 2019 and for Stadia in October 2020."
+    },
+    {
+      "id": 1725258817,
+      "slug": "dark-souls-iii",
+      "title": "Dark Souls III",
+      "genre": "Aventura RPG",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/b/bb/Dark_souls_3_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Dark_Souls_III",
+      "description": "Dark Souls III is a 2016 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. Released for the PlayStation 4, Xbox One, and Windows, it is the third and final entry in the Dark Souls trilogy. The game follows the Ashen One, an unkindled warrior, on a quest involving the Lords of Cinder and the fading First Flame. It is played from a third-person perspective, and players use weapons, armour, magic, shields, and consumables to fight enemies. Series creator Hidetaka Miyazaki returned as a director after directing Dark Souls I and having a supervisory role on Dark Souls II."
+    },
+    {
+      "id": 847376546,
+      "slug": "bloodborne",
+      "title": "Bloodborne",
+      "genre": "Aventura RPG",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Bloodborne",
+      "description": "Bloodborne is a 2015 action role-playing game developed by FromSoftware and published by Sony Computer Entertainment for the PlayStation 4. The game follows a Hunter through the decrepit Gothic, Victorian-era inspired city of Yharnam, whose inhabitants are afflicted with a blood-borne disease. Attempting to find the source of the plague, the player's character unravels the city's mysteries while fighting beasts and eldritch beings."
+    },
+    {
+      "id": 359440213,
+      "slug": "resident-evil-2-remake",
+      "title": "Resident Evil 2 Remake",
+      "genre": "Survival horror",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/Resident_Evil_2_Remake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil_2_(2019_video_game)",
+      "description": "Resident Evil 2 is a 2019 survival horror game developed and published by Capcom. A remake of the 1998 game Resident Evil 2, it was released for PlayStation 4, Windows, and Xbox One in January 2019 and for Amazon Luna, PlayStation 5, Xbox Series X/S in June 2022, with a cloud version for Nintendo Switch released the following November. Versions for iOS, iPadOS, and macOS were released in December 2024, and a version for Nintendo Switch 2 released in October of 2026. The player controls rookie police officer Leon S. Kennedy and college student Claire Redfield as they attempt to escape Raccoon City during a viral outbreak that turns ordinary citizens into zombies and other monsters."
+    },
+    {
+      "id": 837470435,
+      "slug": "silent-hill-2-remake",
+      "title": "Silent Hill 2 Remake",
+      "genre": "Survival horror",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Silent_Hill_2_Remake",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 46800122,
+      "slug": "bioshock-infinite",
+      "title": "BioShock Infinite",
+      "genre": "Acción-aventura",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/BioShock_Infinite",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1086829056,
+      "slug": "uncharted-4-a-thief-s-end",
+      "title": "Uncharted 4: A Thief's End",
+      "genre": "Acción-aventura",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Uncharted_4%3A_A_Thief's_End",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 835925462,
+      "slug": "spider-man-2018",
+      "title": "Spider-Man (2018)",
+      "genre": "Plataformas de acción",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_(2018)",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 324453927,
+      "slug": "horizon-zero-dawn",
+      "title": "Horizon Zero Dawn",
+      "genre": "Aventura en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1930728679,
+      "slug": "the-last-of-us-part-ii",
+      "title": "The Last of Us Part II",
+      "genre": "Aventura en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_II",
+      "description": "The Last of Us Part II is a 2020 action-adventure game developed by Naughty Dog and published by Sony Interactive Entertainment. Set four years after The Last of Us (2013), the game focuses on two playable characters in a post-apocalyptic United States whose lives intertwine: Ellie, who sets out in revenge for Joel's murder, and Abby, a soldier who killed Joel and becomes involved in a conflict between her militia and a religious cult. The game uses a third-person perspective; the player must fight human enemies and zombie-like creatures with firearms, improvised weapons, and stealth."
+    },
+    {
+      "id": 1926418102,
+      "slug": "ghost-of-tsushima",
+      "title": "Ghost of Tsushima",
+      "genre": "Acción-aventura",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Ghost_of_Tsushima",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 424906142,
+      "slug": "assassin-s-creed-odyssey",
+      "title": "Assassin's Creed Odyssey",
+      "genre": "Aventura RPG",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Odyssey",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 851547713,
+      "slug": "assassin-s-creed-valhalla",
+      "title": "Assassin's Creed Valhalla",
+      "genre": "Aventura RPG",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Valhalla",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1341156106,
+      "slug": "far-cry-5",
+      "title": "Far Cry 5",
+      "genre": "Aventura en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Far_Cry_5",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 306033064,
+      "slug": "watch-dogs-legion",
+      "title": "Watch Dogs: Legion",
+      "genre": "Acción en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Watch_Dogs%3A_Legion",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1551974464,
+      "slug": "forza-horizon-5",
+      "title": "Forza Horizon 5",
+      "genre": "Corrida",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/86/Forza_Horizon_5_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Forza_Horizon_5",
+      "description": "Forza Horizon 5 is a 2021 racing game developed by Playground Games and published by Xbox Game Studios. It is the fifth Forza Horizon title, following Forza Horizon 4, and the twelfth main instalment in the Forza series. The game is set in a fictionalised representation of Mexico. It was released on 9 November 2021 for Windows, Xbox One, and Xbox Series X/S. It marks the final mainline Forza instalment released on Xbox One. The game was also released for PlayStation 5 on 29 April 2025, the first instance of a mainline Forza game being released on a non-Microsoft platform."
+    },
+    {
+      "id": 1321773332,
+      "slug": "gran-turismo-7",
+      "title": "Gran Turismo 7",
+      "genre": "Corrida",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/14/Gran_Turismo_7_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Gran_Turismo_7",
+      "description": "Gran Turismo 7 is a 2022 sim racing video game developed by Polyphony Digital and published by Sony Interactive Entertainment. It is the eighth main installment and the thirteenth overall in the Gran Turismo series, following Gran Turismo Sport (2017). The game was released for the PlayStation 4 and PlayStation 5. Gran Turismo 7 features virtual reality (VR) support with PlayStation VR2 through a free in-game update."
+    },
+    {
+      "id": 142708509,
+      "slug": "fifa-23",
+      "title": "FIFA 23",
+      "genre": "Deportes",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a6/FIFA_23_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/FIFA_23",
+      "description": "FIFA 23 is a football video game published by EA Sports. It is the 30th and final installment in the FIFA series that is developed by EA Sports, and released worldwide on 30 September 2022 for Nintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One, Xbox Series X/S, and Stadia."
+    },
+    {
+      "id": 1162035827,
+      "slug": "nba-2k23",
+      "title": "NBA 2K23",
+      "genre": "Deportes",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/d7/NBA_2K23_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/NBA_2K23",
+      "description": "NBA 2K23 is a 2022 basketball video game developed by Visual Concepts and published by 2K. Based on the National Basketball Association (NBA), it is the 24th installment in the NBA 2K franchise, the successor to NBA 2K22 and the predecessor to NBA 2K24. The game was released on September 9, 2022, for Windows, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One and Xbox Series X/S. The NBA 2K23 Arcade Edition was released on iOS, macOS and tvOS through Apple Arcade on October 18, 2022. The online servers for the game were shut down on December 31, 2024."
+    },
+    {
+      "id": 2057399055,
+      "slug": "madden-nfl-24",
+      "title": "Madden NFL 24",
+      "genre": "Deportes",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/b/b0/Madden_NFL_24_Cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Madden_NFL_24",
+      "description": "Madden NFL 24 is an American football video game developed by EA Tiburon and published by EA Sports. Based on the National Football League (NFL), it is the 34th installment of the Madden NFL series and follows Madden NFL 23. Buffalo Bills quarterback Josh Allen is the cover athlete for the game."
+    },
+    {
+      "id": 543095035,
+      "slug": "rocket-league",
+      "title": "Rocket League",
+      "genre": "Deportes de videojuego",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rocket_League_coverart.jpg/330px-Rocket_League_coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Rocket_League",
+      "description": "Rocket League is a 2015 vehicular soccer video game developed and published by Psyonix. A sequel to 2008's Supersonic Acrobatic Rocket-Powered Battle-Cars, Rocket League features up to eight players assigned to each of the two teams, using \"rocket-powered\" vehicles to hit a ball into their opponent's goal and score points over the course of a match. The game includes single-player and multiplayer modes that can be played both locally and online, including cross-platform play between all versions."
+    },
+    {
+      "id": 1865423443,
+      "slug": "overwatch-2",
+      "title": "Overwatch 2",
+      "genre": "Shooter en primera persona multijugador",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/89/Overwatch_2_Steam_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Overwatch_(2023_video_game)",
+      "description": "Overwatch is a 2023 first-person hero shooter video game by Blizzard Entertainment. As a sequel and replacement to the original 2016 Overwatch, the game includes new game modes and a reduction in team size from six to five. The game is free-to-play on Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S and features full cross-platform play."
+    },
+    {
+      "id": 212532360,
+      "slug": "call-of-duty-modern-warfare-ii",
+      "title": "Call of Duty: Modern Warfare II",
+      "genre": "Disparos en primera persona",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/4a/Call_of_Duty_Modern_Warfare_II_Key_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Modern_Warfare_II_(2022_video_game)",
+      "description": "Call of Duty: Modern Warfare II is a 2022 first-person shooter game developed by Infinity Ward and published by Activision. It is the nineteenth installment of the Call of Duty series, serving as a sequel to the 2019 reboot of the Modern Warfare sub-series. The game was released on October 28, 2022, for PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S."
+    },
+    {
+      "id": 1147904134,
+      "slug": "battlefield-2042",
+      "title": "Battlefield 2042",
+      "genre": "Shooter en tercera persona",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/ec/Battlefield_2042_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Battlefield_2042",
+      "description": "Battlefield 2042 is a 2021 online-only multiplayer first-person shooter game developed by DICE and published by Electronic Arts. The seventeenth installment in the Battlefield series, it was released on November 19, 2021, for Microsoft Windows, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S. Unlike previous games in the series, Battlefield 2042 is solely multiplayer and does not have a single-player campaign. It is also the first installment to feature support for cross-platform play. It was the final Battlefield game to be released for the PlayStation 4 and Xbox One platforms."
+    },
+    {
+      "id": 1542098184,
+      "slug": "apex-legends",
+      "title": "Apex Legends",
+      "genre": "Battle royale",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/db/Apex_legends_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Apex_Legends",
+      "description": "Apex Legends is a 2019 battle royale-hero shooter video game developed by Respawn Entertainment and published by Electronic Arts, set in the same science fiction universe as Respawn's Titanfall series. It is offered free-to-play and is continuously updated under the games as a service model; the game was originally released for PlayStation 4, Windows, and Xbox One in February 2019 and was followed by versions for Nintendo Switch in 2021 and both PlayStation 5 and Xbox Series X/S in 2022, and Nintendo Switch 2 in 2025. All versions support cross-platform multiplayer. A mobile version designed for touchscreens was briefly available until its discontinuation in 2023."
+    },
+    {
+      "id": 1353036573,
+      "slug": "fortnite-battle-royale",
+      "title": "Fortnite Battle Royale",
+      "genre": "Battle royale",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1483725756,
+      "slug": "pubg-battlegrounds",
+      "title": "PUBG: Battlegrounds",
+      "genre": "Battle royale",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/PUBG%3A_Battlegrounds",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1350670653,
+      "slug": "valorant",
+      "title": "Valorant",
+      "genre": "Shooter táctico multijugador",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Valorant_logo_-_pink_color_version.svg/330px-Valorant_logo_-_pink_color_version.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Valorant",
+      "description": "Valorant is a 2020 first-person tactical hero shooter video game developed and published by Riot Games. A free-to-play game, Valorant takes inspiration from the Counter-Strike series, borrowing several mechanics such as the buy menu, spray patterns, and inaccuracy while moving. Development started in 2014 and was teased under the codename Project A in 2019; the game was released on June 2, 2020, for Windows. It was ported to the PlayStation 5 and Xbox Series X/S in June 2024, albeit without crossplay between PC and console clients. A mobile version, Valorant Mobile, launched in China on August 19, 2025, with a global release set at a later date."
+    },
+    {
+      "id": 424125682,
+      "slug": "league-of-legends",
+      "title": "League of Legends",
+      "genre": "MOBA",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/League_of_Legends",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 2052843114,
+      "slug": "dota-2",
+      "title": "Dota 2",
+      "genre": "MOBA",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Dota_2",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 944115765,
+      "slug": "counter-strike-2",
+      "title": "Counter-Strike 2",
+      "genre": "Shooter táctico multijugador",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f2/CS2_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Counter-Strike_2",
+      "description": "Counter-Strike 2 is a 2023 free-to-play first-person shooter video game developed and published by Valve. It is the fifth main entry in the Counter-Strike series, produced as an updated version of the previous entry, Counter-Strike: Global Offensive (2012). As with its predecessor, the game pits two opposing teams, the Counter-Terrorists and the Terrorists, against each other in various objective-based game modes."
+    },
+    {
+      "id": 200917677,
+      "slug": "team-fortress-2",
+      "title": "Team Fortress 2",
+      "genre": "Shooter en primera persona multijugador",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Team_Fortress_2",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1595926131,
+      "slug": "minecraft",
+      "title": "Minecraft",
+      "genre": "Sandbox",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Minecraft",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1841839216,
+      "slug": "roblox",
+      "title": "Roblox",
+      "genre": "Sandbox multijugador",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Roblox",
+      "description": "Roblox is an online game platform and game creation system developed by Roblox Corporation that allows users to program and play games created by themselves or other users. It was developed by David Baszucki and Erik Cassel in 2004, and released to the public in 2006. As of February 2025, the platform has reported an average of 85.3 million daily active users. According to the company, its monthly player base includes half of all American children under the age of 16."
+    },
+    {
+      "id": 1082381092,
+      "slug": "genshin-impact",
+      "title": "Genshin Impact",
+      "genre": "Aventura RPG",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5d/Genshin_Impact_logo.svg/330px-Genshin_Impact_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Genshin_Impact",
+      "description": "Genshin Impact is a 2020 action role-playing video game developed and published by miHoYo. It is distributed outside China by miHoYo's international subsidiary Cognosphere, also known as HoYoverse. At its core, the game features an anime style, open-world environment, an action-focused battle system consisting of elemental magic with character-switching, and a mythical main story. Genshin Impact is a free-to-play game monetized through gacha mechanics, which is updated regularly using the games as a service model. It was originally released for Android, iOS, PlayStation 4, and Windows, followed by the PlayStation 5 in 2021, and Xbox Series X/S in 2024. In China, a native port for HarmonyOS NEXT was released in September 2025. Support for PlayStation 4 was removed in April 2026."
+    },
+    {
+      "id": 1114139758,
+      "slug": "honkai-star-rail",
+      "title": "Honkai: Star Rail",
+      "genre": "RPG de acción por turnos",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Honkai%3A_Star_Rail",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 731924,
+      "slug": "portal-2",
+      "title": "Portal 2",
+      "genre": "Puzles y plataformas",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/GTA_V",
+      "description": "Videojuego de puzles en primera persona."
+    },
+    {
+      "id": 1307826930,
+      "slug": "grand-theft-auto-san-andreas",
+      "title": "Grand Theft Auto: San Andreas",
+      "genre": "Aventura en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_San_Andreas",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 1053399085,
+      "slug": "mafia-iii",
+      "title": "Mafia III",
+      "genre": "Aventura en mundo abierto",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Mafia_III",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 398629,
+      "slug": "stardew-valley",
+      "title": "Stardew Valley",
+      "genre": "Simulación y granja",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077%3A_Phantom_Liberty",
+      "description": "Simulador de granja y vida en un pueblo."
+    },
+    {
+      "id": 137634360,
+      "slug": "starfield",
+      "title": "Starfield",
+      "genre": "RPG de acción",
+      "platforms": [],
+      "release": "Juego destacado",
+      "releaseIso": null,
+      "image": "",
+      "rating": 0,
+      "url": "https://en.wikipedia.org/wiki/Starfield",
+      "description": "Ficha creada por Qwen. Consulta la fuente enlazada para más información."
+    },
+    {
+      "id": 2118222555,
+      "slug": "wish-upon-a-llama",
+      "title": "Wish Upon A Llama",
+      "genre": "Próximo estreno",
+      "platforms": [],
+      "release": "9 dic 2026",
+      "releaseIso": "2026-12-09",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.wikidata.org/wiki/Q135025670",
+      "description": "2026 video game developed by Millionhare Studios",
+      "source": "Wikidata"
+    },
+    {
+      "id": "opera_4564",
+      "slug": "gothic-3-classic",
+      "title": "Gothic 3 Classic",
+      "genre": "RPG",
+      "platforms": [
+        "Xbox",
+        "Playstation"
+      ],
+      "release": "24 nov 2026",
+      "releaseIso": "2026-11-24",
+      "image": "https://proxy.gxcorner.games/resizer/assets/gxc_igdb_f_napwzz_e015c792d8.jpg",
+      "rating": 0,
+      "url": "https://store.playstation.com/en-us/concept/10009603",
+      "description": "Lanzamiento publicado en el calendario de Opera GX.",
+      "source": "Opera GX"
+    },
+    {
+      "id": "opera_4648",
+      "slug": "world-of-tanks-holiday-ops-2027",
+      "title": "World of Tanks - Holiday Ops 2027",
+      "genre": "Disparos · Simulator · Estrategia",
+      "platforms": [
+        "Windows"
+      ],
+      "release": "4 dic 2026",
+      "releaseIso": "2026-12-04",
+      "image": "https://proxy.gxcorner.games/resizer/assets/Opera_GX_Calendar_264x352_1_ba68fded44.png",
+      "rating": 0,
+      "url": "https://track.wargaming-aff.com/click?pid=6808&offer_id=132&sub1=gx-row-wargaming-worldoftanks-gxc",
+      "description": "Lanzamiento publicado en el calendario de Opera GX.",
+      "source": "Opera GX"
+    },
+    {
+      "id": 2021862605,
+      "slug": "professor-layton-and-the-new-world-of-steam",
+      "title": "Professor Layton and the New World of Steam",
+      "genre": "Próximo estreno",
+      "platforms": [],
+      "release": "10 dic 2026",
+      "releaseIso": "2026-12-10",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.wikidata.org/wiki/Q116734043",
+      "description": "2026 video game",
+      "source": "Wikidata"
+    },
+    {
+      "id": 1887346153,
+      "slug": "chunithm-mate-plus",
+      "title": "Chunithm Mate Plus",
+      "genre": "Próximo estreno",
+      "platforms": [],
+      "release": "10 dic 2026",
+      "releaseIso": "2026-12-10",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.wikidata.org/wiki/Q142389024",
+      "description": "Próximo videojuego anunciado.",
+      "source": "Wikidata"
+    },
+    {
+      "id": 1232363066,
+      "slug": "aeruta",
+      "title": "Aeruta",
+      "genre": "Próximo estreno",
+      "platforms": [],
+      "release": "10 dic 2026",
+      "releaseIso": "2026-12-10",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.wikidata.org/wiki/Q135026238",
+      "description": "2025 video game developed by FromDawn Games",
+      "source": "Wikidata"
+    },
+    {
+      "id": "pcgg_1078394490",
+      "slug": "hela-of-mice-magic",
+      "title": "Hela: Of Mice & Magic",
+      "genre": "adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "1 dic 2026",
+      "releaseIso": "2026-12-01",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/hela-of-mice-and-magic/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1230631170",
+      "slug": "night-machine",
+      "title": "Night Machine",
+      "genre": "strategy · adventure · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "2 dic 2026",
+      "releaseIso": "2026-12-02",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/night-machine/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_273411670",
+      "slug": "aeterna-lucis",
+      "title": "Aeterna Lucis",
+      "genre": "role playing rpg · adventure · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/aeterna-lucis/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1919821328",
+      "slug": "apple-crumble",
+      "title": "Apple Crumble",
+      "genre": "adventure · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/apple-crumble/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1818391551",
+      "slug": "dragon-quest-monsters-the-withered-world",
+      "title": "Dragon Quest Monsters: The Withered World",
+      "genre": "role playing rpg · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/dragon-quest-monsters-the-withered-world/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1542578931",
+      "slug": "dumpster-gang",
+      "title": "Dumpster Gang",
+      "genre": "simulator · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/dumpster-gang/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_583983961",
+      "slug": "edge-of-memories",
+      "title": "Edge of Memories",
+      "genre": "role playing rpg · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/edge-of-memories/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_523518926",
+      "slug": "rayman-legends-retold",
+      "title": "Rayman Legends Retold",
+      "genre": "platform · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/rayman-legends-retold/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_846374873",
+      "slug": "rayman-origins-enhanced-edition",
+      "title": "Rayman Origins: Enhanced Edition",
+      "genre": "platform · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/rayman-origins-enhanced-edition/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_2055169178",
+      "slug": "sombras-negative-frames",
+      "title": "Sombras: Negative Frames",
+      "genre": "simulator · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/sombras-negative-frames/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_114603621",
+      "slug": "the-road-of-dust-and-sorrow",
+      "title": "The Road of Dust and Sorrow",
+      "genre": "puzzle · adventure · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/the-road-of-dust-and-sorrow/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1446500444",
+      "slug": "thief-the-dark-project-remastered",
+      "title": "Thief: The Dark Project Remastered",
+      "genre": "simulator · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/thief-the-dark-project-remastered/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1113141143",
+      "slug": "waltz-and-jam",
+      "title": "Waltz and Jam",
+      "genre": "puzzle · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/waltz-and-jam/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_342195364",
+      "slug": "warhammer-40-000-dawn-of-war-iv",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "genre": "strategy",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/warhammer-40-000-dawn-of-war-4/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1073803535",
+      "slug": "acts-of-blood",
+      "title": "Acts of Blood",
+      "genre": "fighting · hack and slash beat em up · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "4 dic 2026",
+      "releaseIso": "2026-12-04",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/acts-of-blood/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_500443801",
+      "slug": "heidi-s-legacy-mountains-calling",
+      "title": "Heidi's Legacy: Mountains Calling",
+      "genre": "simulator · adventure · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "4 dic 2026",
+      "releaseIso": "2026-12-04",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/heidis-legacy-mountains-calling/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_876656783",
+      "slug": "petit-planet",
+      "title": "Petit Planet",
+      "genre": "role playing rpg · simulator · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "4 dic 2026",
+      "releaseIso": "2026-12-04",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/petit-planet/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_2102085511",
+      "slug": "did-you-see-that",
+      "title": "Did You See That?",
+      "genre": "puzzle · simulator · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "7 dic 2026",
+      "releaseIso": "2026-12-07",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/did-you-see-that/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_70248749",
+      "slug": "mik",
+      "title": "Mik",
+      "genre": "adventure · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "7 dic 2026",
+      "releaseIso": "2026-12-07",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/mik/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1864248821",
+      "slug": "muri-wildwoods",
+      "title": "Muri: Wildwoods",
+      "genre": "platform · puzzle · simulator",
+      "platforms": [
+        "PC"
+      ],
+      "release": "7 dic 2026",
+      "releaseIso": "2026-12-07",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/muri-wildwoods/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_792184119",
+      "slug": "sushi-on-wheels",
+      "title": "Sushi on Wheels",
+      "genre": "simulator · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "7 dic 2026",
+      "releaseIso": "2026-12-07",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/sushi-on-wheels/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1352859602",
+      "slug": "unharvest",
+      "title": "Unharvest",
+      "genre": "simulator",
+      "platforms": [
+        "PC"
+      ],
+      "release": "7 dic 2026",
+      "releaseIso": "2026-12-07",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/unharvest/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_760542971",
+      "slug": "diorama-tactics",
+      "title": "Diorama Tactics",
+      "genre": "strategy · turn based strategy tbs · tactical",
+      "platforms": [
+        "PC"
+      ],
+      "release": "8 dic 2026",
+      "releaseIso": "2026-12-08",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/diorama-tactics/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_167001745",
+      "slug": "drunken-goddess-reflux",
+      "title": "Drunken Goddess Reflux",
+      "genre": "simulator · strategy · adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "8 dic 2026",
+      "releaseIso": "2026-12-08",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/drunken-goddess-reflux/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_48933218",
+      "slug": "guns-of-eschaton",
+      "title": "Guns of Eschaton",
+      "genre": "shooter",
+      "platforms": [
+        "PC"
+      ],
+      "release": "8 dic 2026",
+      "releaseIso": "2026-12-08",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/guns-of-eschaton/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_699946575",
+      "slug": "never-be-alone",
+      "title": "Never Be Alone",
+      "genre": "adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "8 dic 2026",
+      "releaseIso": "2026-12-08",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/never-be-alone/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1302417416",
+      "slug": "4-am",
+      "title": "4:AM",
+      "genre": "adventure · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "10 dic 2026",
+      "releaseIso": "2026-12-10",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/4-am/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_1153356100",
+      "slug": "attack-on-titan-3",
+      "title": "Attack on Titan 3",
+      "genre": "hack and slash beat em up",
+      "platforms": [
+        "PC"
+      ],
+      "release": "10 dic 2026",
+      "releaseIso": "2026-12-10",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/attack-on-titan-3/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_115563813",
+      "slug": "ruff-day",
+      "title": "Ruff Day",
+      "genre": "simulator · indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "10 dic 2026",
+      "releaseIso": "2026-12-10",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/ruff-day/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "pcgg_273571392",
+      "slug": "stage-tour",
+      "title": "Stage Tour",
+      "genre": "music",
+      "platforms": [
+        "PC"
+      ],
+      "release": "10 dic 2026",
+      "releaseIso": "2026-12-10",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.pcgamesguide.co.uk/games/stage-tour/",
+      "description": "Lanzamiento con fecha confirmada en el calendario de PC Games Guide.",
+      "source": "PC Games Guide"
+    },
+    {
+      "id": "1vx_1126658293",
+      "slug": "star-citizen",
+      "title": "Star Citizen",
+      "genre": "Shooter · Role-playing (RPG) · Simulator",
+      "platforms": [
+        "PC"
+      ],
+      "release": "30 ago 2013",
+      "releaseIso": "2013-08-30",
+      "image": "/media/igdb/cocrru.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/star-citizen",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_244878737",
+      "slug": "inzoi",
+      "title": "Inzoi",
+      "genre": "Simulator · Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "28 mar 2025",
+      "releaseIso": "2025-03-28",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pfe.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/inzoi",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1395416283",
+      "slug": "craftopia",
+      "title": "Craftopia",
+      "genre": "Role-playing (RPG) · Hack and slash/Beat &#x27;em up · Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "xb1"
+      ],
+      "release": "5 jul 2020",
+      "releaseIso": "2020-07-05",
+      "image": "/media/igdb/cod3sf.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/craftopia",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1134097126",
+      "slug": "hytale",
+      "title": "Hytale",
+      "genre": "Role-playing (RPG) · Simulator · Adventure",
+      "platforms": [
+        "Linux",
+        "PC",
+        "Mac"
+      ],
+      "release": "13 ene 2026",
+      "releaseIso": "2026-01-13",
+      "image": "/media/igdb/cobc4t.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/hytale",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_2011490590",
+      "slug": "fellowship--2",
+      "title": "Fellowship",
+      "genre": "Role-playing (RPG)",
+      "platforms": [
+        "PC"
+      ],
+      "release": "16 oct 2025",
+      "releaseIso": "2025-10-16",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab60.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/fellowship--2",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1616483667",
+      "slug": "subnautica-2",
+      "title": "Subnautica 2",
+      "genre": "Adventure",
+      "platforms": [
+        "XSX",
+        "PC"
+      ],
+      "release": "14 may 2026",
+      "releaseIso": "2026-05-14",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8yd0.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/subnautica-2",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1036501407",
+      "slug": "slay-the-spire-ii",
+      "title": "Slay the Spire II",
+      "genre": "Strategy · Indie · Card & Board Game",
+      "platforms": [
+        "Linux",
+        "PC",
+        "Mac"
+      ],
+      "release": "5 mar 2026",
+      "releaseIso": "2026-03-05",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocle0.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/slay-the-spire-ii",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_962697068",
+      "slug": "1666-amsterdam",
+      "title": "1666: Amsterdam",
+      "genre": "Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "25 ago 2026",
+      "releaseIso": "2026-08-25",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mk.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/1666-amsterdam",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1995106586",
+      "slug": "fatekeeper",
+      "title": "Fatekeeper",
+      "genre": "Role-playing (RPG) · Hack and slash/Beat &#x27;em up · Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "2 jun 2026",
+      "releaseIso": "2026-06-02",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7p3.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/fatekeeper",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_2095169460",
+      "slug": "path-of-exile-2",
+      "title": "Path of Exile 2",
+      "genre": "Role-playing (RPG) · Hack and slash/Beat &#x27;em up · Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "6 dic 2024",
+      "releaseIso": "2024-12-06",
+      "image": "/media/igdb/co8ae0.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/path-of-exile-2",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_432520915",
+      "slug": "paralives",
+      "title": "Paralives",
+      "genre": "Simulator · Indie",
+      "platforms": [
+        "PC",
+        "Mac"
+      ],
+      "release": "25 may 2026",
+      "releaseIso": "2026-05-25",
+      "image": "/media/igdb/coa4iq.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/paralives",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_6050704",
+      "slug": "heroes-of-might-and-magic-olden-era",
+      "title": "Heroes of Might & Magic: Olden Era",
+      "genre": "Role-playing (RPG) · Strategy · Turn-based strategy (TBS)",
+      "platforms": [
+        "PC"
+      ],
+      "release": "30 abr 2026",
+      "releaseIso": "2026-04-30",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqh4.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/heroes-of-might-and-magic-olden-era",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1270662807",
+      "slug": "solasta-ii",
+      "title": "Solasta II",
+      "genre": "Role-playing (RPG) · Strategy · Turn-based strategy (TBS)",
+      "platforms": [
+        "PC"
+      ],
+      "release": "12 mar 2026",
+      "releaseIso": "2026-03-12",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ko9.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/solasta-ii",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1212066239",
+      "slug": "manor-lords",
+      "title": "Manor Lords",
+      "genre": "Real Time Strategy (RTS) · Simulator · Strategy",
+      "platforms": [
+        "PC",
+        "xb1"
+      ],
+      "release": "26 abr 2024",
+      "releaseIso": "2024-04-26",
+      "image": "/media/igdb/co8550.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/manor-lords",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1180457139",
+      "slug": "wardogs",
+      "title": "Wardogs",
+      "genre": "Shooter · Simulator · Tactical",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "10 sept 2026",
+      "releaseIso": "2026-09-10",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs6d.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/wardogs",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1223933278",
+      "slug": "titan-quest-ii",
+      "title": "Titan Quest II",
+      "genre": "Role-playing (RPG) · Hack and slash/Beat &#x27;em up · Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "1 ago 2025",
+      "releaseIso": "2025-08-01",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6x9v.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/titan-quest-ii",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1982613752",
+      "slug": "half-sword",
+      "title": "Half Sword",
+      "genre": "Fighting · Simulator · Hack and slash/Beat &#x27;em up",
+      "platforms": [
+        "PC"
+      ],
+      "release": "30 ene 2026",
+      "releaseIso": "2026-01-30",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7aeq.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/half-sword",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1093001189",
+      "slug": "archeage-chronicles",
+      "title": "ArcheAge Chronicles",
+      "genre": "Role-playing (RPG) · Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "3 nov 2026",
+      "releaseIso": "2026-11-03",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xgc.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/archeage-chronicles",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1165201",
+      "slug": "no-rest-for-the-wicked--1",
+      "title": "No Rest for the Wicked",
+      "genre": "Role-playing (RPG) · Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "18 abr 2024",
+      "releaseIso": "2024-04-18",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9r.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/no-rest-for-the-wicked--1",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_874611797",
+      "slug": "hunger--2",
+      "title": "Hunger",
+      "genre": "Shooter · Role-playing (RPG)",
+      "platforms": [
+        "PC"
+      ],
+      "release": "3 dic 2026",
+      "releaseIso": "2026-12-03",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qn0.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/hunger--2",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1506823870",
+      "slug": "starseeker-astroneer-expeditions",
+      "title": "Starseeker: Astroneer Expeditions",
+      "genre": "Adventure",
+      "platforms": [
+        "XSX",
+        "switch 2",
+        "PC"
+      ],
+      "release": "11 jun 2026",
+      "releaseIso": "2026-06-11",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc029.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/starseeker-astroneer-expeditions",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_204866316",
+      "slug": "gray-zone-warfare",
+      "title": "Gray Zone Warfare",
+      "genre": "Shooter · Simulator · Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "30 abr 2024",
+      "releaseIso": "2024-04-30",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocd87.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/gray-zone-warfare",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1091065158",
+      "slug": "jump-space",
+      "title": "Jump Space",
+      "genre": "Shooter · Adventure · Indie",
+      "platforms": [
+        "XSX",
+        "PC"
+      ],
+      "release": "19 sept 2025",
+      "releaseIso": "2025-09-19",
+      "image": "/media/igdb/coa8fd.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/jump-space",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_274511802",
+      "slug": "pioner",
+      "title": "Pioner",
+      "genre": "Shooter · Role-playing (RPG) · Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "16 dic 2025",
+      "releaseIso": "2025-12-16",
+      "image": "/media/igdb/co9amt.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/pioner",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1107810997",
+      "slug": "witchfire",
+      "title": "Witchfire",
+      "genre": "Shooter · Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "23 sept 2024",
+      "releaseIso": "2024-09-23",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lxp.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/witchfire",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_963886499",
+      "slug": "grounded-2",
+      "title": "Grounded 2",
+      "genre": "Role-playing (RPG) · Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "29 jul 2025",
+      "releaseIso": "2025-07-29",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwo.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/grounded-2",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1789479948",
+      "slug": "morbid-metal",
+      "title": "Morbid Metal",
+      "genre": "Role-playing (RPG) · Hack and slash/Beat &#x27;em up · Indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "8 abr 2026",
+      "releaseIso": "2026-04-08",
+      "image": "/media/igdb/cobvbb.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/morbid-metal",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1821796324",
+      "slug": "windrose",
+      "title": "Windrose",
+      "genre": "Role-playing (RPG) · Adventure · Indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "14 abr 2026",
+      "releaseIso": "2026-04-14",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwn8.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/windrose",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_825072723",
+      "slug": "alabaster-dawn--1",
+      "title": "Alabaster Dawn",
+      "genre": "Role-playing (RPG) · Hack and slash/Beat &#x27;em up · Adventure",
+      "platforms": [
+        "Linux",
+        "PC"
+      ],
+      "release": "7 may 2026",
+      "releaseIso": "2026-05-07",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8nk9.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/alabaster-dawn--1",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_460726659",
+      "slug": "skate--1",
+      "title": "Skate.",
+      "genre": "Sport",
+      "platforms": [
+        "XSX",
+        "PS4",
+        "PC"
+      ],
+      "release": "16 sept 2025",
+      "releaseIso": "2025-09-16",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coac6d.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/skate--1",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_482423051",
+      "slug": "sand-raiders-of-sophie",
+      "title": "Sand: Raiders Of Sophie",
+      "genre": "Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "22 jun 2026",
+      "releaseIso": "2026-06-22",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc93o.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/sand-raiders-of-sophie",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1015742902",
+      "slug": "mini-royale",
+      "title": "Mini Royale",
+      "genre": "Shooter · Adventure · Indie",
+      "platforms": [
+        "Linux",
+        "PC"
+      ],
+      "release": "27 mar 2025",
+      "releaseIso": "2025-03-27",
+      "image": "/media/igdb/co4qyc.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/mini-royale",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1184117864",
+      "slug": "tears-of-metal",
+      "title": "Tears of Metal",
+      "genre": "Indie",
+      "platforms": [
+        "XSX",
+        "PC"
+      ],
+      "release": "22 jul 2026",
+      "releaseIso": "2026-07-22",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bic.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/tears-of-metal",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1790534214",
+      "slug": "wanderburg",
+      "title": "Wanderburg",
+      "genre": "Role-playing (RPG) · Simulator · Strategy",
+      "platforms": [
+        "PC"
+      ],
+      "release": "8 sept 2026",
+      "releaseIso": "2026-09-08",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyc5.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/wanderburg",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1650511046",
+      "slug": "dreadmoor",
+      "title": "Dreadmoor",
+      "genre": "Role-playing (RPG) · Simulator · Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "9 nov 2026",
+      "releaseIso": "2026-11-09",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2dx.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/dreadmoor",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_480111937",
+      "slug": "the-legend-of-khiimori",
+      "title": "The Legend of Khiimori",
+      "genre": "Adventure",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "3 mar 2026",
+      "releaseIso": "2026-03-03",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg18.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/the-legend-of-khiimori",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1315065063",
+      "slug": "killer-bean",
+      "title": "Killer Bean",
+      "genre": "Shooter · Adventure · Indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "8 jun 2026",
+      "releaseIso": "2026-06-08",
+      "image": "/media/igdb/co7ht7.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/killer-bean",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1903328561",
+      "slug": "hyper-light-breaker",
+      "title": "Hyper Light Breaker",
+      "genre": "Hack and slash/Beat &#x27;em up · Adventure · Indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "14 ene 2025",
+      "releaseIso": "2025-01-14",
+      "image": "/media/igdb/co9ac3.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/hyper-light-breaker",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_418582951",
+      "slug": "killer-inn",
+      "title": "Killer Inn",
+      "genre": "Shooter",
+      "platforms": [
+        "PC"
+      ],
+      "release": "12 feb 2026",
+      "releaseIso": "2026-02-12",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xgr.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/killer-inn",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_34234633",
+      "slug": "windblown",
+      "title": "Windblown",
+      "genre": "Hack and slash/Beat &#x27;em up · Indie",
+      "platforms": [
+        "PC"
+      ],
+      "release": "24 oct 2024",
+      "releaseIso": "2024-10-24",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codswp.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/windblown",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1207124894",
+      "slug": "the-last-caretaker",
+      "title": "The Last Caretaker",
+      "genre": "Simulator · Adventure · Indie",
+      "platforms": [
+        "XSX",
+        "PC"
+      ],
+      "release": "6 nov 2025",
+      "releaseIso": "2025-11-06",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod67m.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/the-last-caretaker",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_789998836",
+      "slug": "dead-as-disco",
+      "title": "Dead as Disco",
+      "genre": "Fighting · Music · Hack and slash/Beat &#x27;em up",
+      "platforms": [
+        "XSX",
+        "switch 2",
+        "PC"
+      ],
+      "release": "5 may 2026",
+      "releaseIso": "2026-05-05",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qfi.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/dead-as-disco",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_856053283",
+      "slug": "witchspire",
+      "title": "Witchspire",
+      "genre": "Role-playing (RPG) · Adventure",
+      "platforms": [
+        "PC"
+      ],
+      "release": "10 jun 2026",
+      "releaseIso": "2026-06-10",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab9s.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/witchspire",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "1vx_1466290435",
+      "slug": "breathedge-2",
+      "title": "Breathedge 2",
+      "genre": "Role-playing (RPG) · Simulator",
+      "platforms": [
+        "XSX",
+        "PC",
+        "PS5"
+      ],
+      "release": "31 ago 2026",
+      "releaseIso": "2026-08-31",
+      "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct26.jpg",
+      "rating": 0,
+      "url": "https://1vx.gg/games/breathedge-2",
+      "description": "Próximo lanzamiento publicado en la cartelera de 1vX.gg.",
+      "source": "1vX.gg"
+    },
+    {
+      "id": "teamcherry_silksong_sea_of_sorrow_2026_12_11",
+      "slug": "hollow-knight-silksong-sea-of-sorrow",
+      "title": "Hollow Knight: Silksong – Sea of Sorrow",
+      "genre": "Expansión · Metroidvania",
+      "platforms": [
+        "PC",
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch",
+        "Nintendo Switch 2"
+      ],
+      "release": "11 dic 2026",
+      "releaseIso": "2026-12-11",
+      "image": "",
+      "rating": 0,
+      "url": "https://www.teamcherry.com.au/",
+      "description": "Primera gran expansión gratuita de Hollow Knight: Silksong. Team Cherry confirmó su lanzamiento para el 11 de diciembre de 2026.",
+      "source": "Team Cherry (confirmación oficial)"
+    }
+  ]
+}

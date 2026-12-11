@@ -10,6 +10,11 @@ class Game {
     required this.color,
     required this.icon,
     this.badge,
+    this.imageUrl,
+    this.priceLabel,
+    this.releaseDate,
+    this.releaseDateIso,
+    this.slug,
   });
 
   final String id;
@@ -22,6 +27,22 @@ class Game {
   final int color;
   final int icon;
   final String? badge;
+  final String? imageUrl;
+  final String? priceLabel;
+  final String? releaseDate;
+  final String? releaseDateIso;
+  final String? slug;
+
+  Map<String, dynamic> toAssistantContext() => {
+    'title': title,
+    'release': releaseDate ?? priceLabel ?? 'Fecha por anunciar',
+    'platforms': platform == 'Plataformas no verificadas'
+        ? const <String>[]
+        : platform.split(' · '),
+    'genres': genre.split(' · '),
+    'rating': rating,
+    if (slug != null) 'url': 'https://en.wikipedia.org/wiki/$slug',
+  };
 
   factory Game.fromMap(String id, Map<String, dynamic> data) => Game(
     id: id,
@@ -34,6 +55,11 @@ class Game {
     color: (data['color'] as num?)?.toInt() ?? 0xFF5438B8,
     icon: (data['icon'] as num?)?.toInt() ?? 0xE3B,
     badge: data['badge'] as String?,
+    imageUrl: data['imageUrl'] as String?,
+    priceLabel: data['priceLabel'] as String?,
+    releaseDate: data['releaseDate'] as String?,
+    releaseDateIso: data['releaseDateIso'] as String?,
+    slug: data['slug'] as String?,
   );
 
   Map<String, dynamic> toMap() => {
@@ -46,6 +72,11 @@ class Game {
     'color': color,
     'icon': icon,
     'badge': badge,
+    'imageUrl': imageUrl,
+    'priceLabel': priceLabel,
+    'releaseDate': releaseDate,
+    'releaseDateIso': releaseDateIso,
+    'slug': slug,
   };
 }
 
